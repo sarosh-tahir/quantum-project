@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# C build artifacts
+*.o
+*.out
+a.out
+
+# Virtual envs
+venv/
+.env/
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
+*~
+*.swp
